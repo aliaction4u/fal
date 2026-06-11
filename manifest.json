@@ -1,0 +1,32 @@
+{
+    "name": "sunlight school",
+
+  "short_name": "sunlight",
+
+  "start_url": "/index.html",
+
+  "display": "standalone",
+
+  "background_color": "#ffffff",
+
+  "theme_color": "#ff0000",
+
+  "icons": [
+
+    {
+
+      "src": "ggh.jpeg",
+
+      "sizes": "192x192",
+
+      "type": "image/jpeg"
+
+    }
+
+    
+
+
+
+  ]
+
+}

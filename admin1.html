@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+  <title>Admin Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="header">
+
+  <h2>📚 Admin Dashboard</h2>
+
+</div>
+
+<div class="card">
+
+  <h3>Total Students</h3>
+
+  <h1 id="totalStudents">0</h1>
+
+</div>
+
+<div class="card">
+
+  <h3>Today's Attendance</h3>
+
+  <h1 id="attendanceCount">0</h1>
+
+</div>
+
+<div class="card">
+
+  <h3>Paid Students</h3>
+
+  <h1 id="paidCount">0</h1>
+
+</div>
+
+<div class="card">
+
+  <h3>Unpaid Students</h3>
+
+  <h1 id="unpaidCount">0</h1>
+
+</div>
+
+<div class="card">
+
+  <h3>🔍 Search Student</h3>
+
+  <input
+
+    id="searchInput"
+
+    placeholder="Enter student name"
+
+  >
+
+  <button onclick="searchStudent()">
+
+    Search
+
+  </button>
+
+  <div id="searchResult"></div>
+
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+<script src="firebase.js"></script>
+
+<script src="admin1.js"></script>
+
+</body>
+
+</html>

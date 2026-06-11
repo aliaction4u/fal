@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+  <title>School System</title>
+<link rel="manifest" href="manifest.json">
+
+<meta name="theme-color" content="#ff0000">
+  <link rel="stylesheet" href="style.css">
+<style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: #e0ecf8; /* Matches a soft, clean aesthetic */
+            color: #333;
+        }
+
+        /* --- MODERN NAVIGATION BAR --- */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: #00b4d8; /* Clean, professional blue */
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            color: #0077b6;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #555;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #00b4d8;
+        }
+
+        /* --- HERO / TOP SECTION --- */
+        .hero-section {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 80px 8%;
+            background: linear-gradient(135deg, #e0f7fa 0%, #ffffff 100%);
+            min-height: 70vh;
+        }
+
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(0, 180, 216, 0.1);
+            color: #0077b6;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hero-content h1 {
+            font-size: 48px;
+            font-weight: 700;
+            line-height: 1.2;
+            color: #1d3557;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+          color: #ffffff;
+          background: rgba(0, 0, 0, 0.1) !important;
+          backdrop-filter: blur(8px);
+          -webkit-backdrop-filter: blur(8px);
+
+            font-size: 18px;
+            line-height: 1.6;
+          color:black;
+            margin-bottom: 30px;
+           border-radius: 12px;
+            padding: 10px;
+
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #00b4d8, #0077b6);
+            color: white;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(0, 180, 216, 0.3);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 180, 216, 0.4);
+        }
+
+        /* --- HERO IMAGE HOLDER --- */
+        /* If you want an image on the right side of the text */
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: flex-end;
+            max-width: 500px;
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        /* Responsive Design for Mobile */
+        @media (max-width: 768px) {
+            .hero-section {
+                flex-direction: column;
+                text-align: center;
+                padding: 40px 5%;
+            }
+            .hero-content h1 {
+                font-size: 32px;
+            }
+            .cta-buttons {
+                justify-content: center;
+            }
+            .hero-image {
+                margin-top: 40px;
+                display: none; /* Hides image on smaller screens if necessary */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Sunlight<span>School</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><l onclick="ph()" > About<l></li>
+            <li><a href="#portal">Portals</a></li>
+        </ul>
+    </nav>
+
+    
+
+<script>
+function ph(){
+
+alert("About:\nApp-name = Sunlight\nweb-link = sunlight.netlify.app\ntime-created = 06/2016\nweb-developer = Abdikarim Ali\ndeveloper-num = 0705467107"
+
+
+
+
+
+ 
+  )
+}
+</script>
+
+
+
+    <header class="hero-section">
+        <div class="hero-content">
+            <span class="badge">Primary & Secondary</span>
+            <h1>Ku soo dhawaada Sunlight School</h1>
+            <p>
+                Waxaan bixinaa waxbarasho tayo leh oo ku baxaysa luuqada Ingiriiska. 
+                Waxaa kuugu diyaar ah macalimiin khibrad iyo aqoon dheer u leh daryeelka 
+                iyo horumarinta mustaqbalka ubadkaaga.
+            </p>
+            <div class="cta-buttons">
+                <a href="index.html" class="btn-primary">Ku Biir Hadda</a>
+            </div>
+        </div>
+        
+        <div class="hero-image">
+             <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=500&q=80" alt="Students learning">
+        </div>
+    </header>
+
+</p>
+
+<!-- LOGIN CARDS -->
+
+<div class="container">
+
+  <div class="card">
+
+    <h3>👨‍🏫 Teacher Login</h3>
+
+    <p1>Manage marks, attendance, payments</p1>
+    <br>
+    <br>
+
+    <button onclick="goTeacher()">Login as Teacher</button>
+
+  </div>
+
+  <div class="card">
+
+    <h3>🎓 Student Login</h3>
+
+    <p2>View results, attendance, progress</p2>
+    <br>
+    <br>
+    <button onclick="goStudent()">Login as Student</button>
+
+  </div>
+
+</div>
+
+
+
+
+
+
+<div class="slider">
+
+
+
+
+  
+  
+  <div class="slide">
+
+    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+
+    <h2>Education: way of success </h2>
+
+  </div>
+ 
+  <div class="slide">
+
+    <img src="https://images.unsplash.com/photo-1588072432836-e10032774350">
+ 
+    <h2>Welcome to Sunlight School</h2>
+
+  </div>
+
+
+
+  <div class="slide">
+
+    <img src="ssu.jpeg">
+
+
+  </div>
+
+
+  <div class="slide">
+
+    <img src="ddu.jpeg">
+
+    <h2>Learn and develop</h2>
+
+  </div>
+
+  <div class="slide">
+
+    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b">
+
+    <h2>Learn • Grow • Succeed</h2>
+
+  </div>
+
+  <div class="slide">
+
+    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644">
+
+    <h2>Modern Education System</h2>
+
+  </div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script >
+let index = 0;
+
+const slides = document.querySelectorAll(".slide");
+
+function showSlide(i) {
+
+  slides.forEach(s => s.classList.remove("active"));
+
+  slides[i].classList.add("active");
+
+}
+
+function nextSlide() {
+
+  index++;
+
+  if (index >= slides.length) index = 0;
+
+  showSlide(index);
+
+}
+
+// change every 10 seconds
+
+setInterval(nextSlide, 7000);
+
+// navigation
+
+function goTeacher() {
+
+  window.location.href = "teacher.html";
+
+}
+
+function goStudent() {
+
+  window.location.href = "student.html";
+
+}
+
+showSlide(0);</script>
+
+
+
+<div class="radiuss">
+  <h2 style="text-align: center;"><span  style="background: linear-gradient(135deg, #f311a8, #22eb22); -webkit-background-clip: text;-webkit-text-fill-color: transparent;">L</span>ogin</h2><br>
+
+  <input type="email" id="ddr" placeholder="enter email"><br><br><br>
+  <button onclick="yy()">save email</button><br><br>
+<LL>About us:</LL><br><br>
+
+  <label>country:: </label>
+
+  <select id="classSelect" style="background-color: #5c5b5b;color: whitesmoke;">
+
+    <option value="class1">Somalia</option>
+
+    <option value="class1">Ethiopia</option>
+
+    <option value="class1">Others</option>
+
+</select><br><br>
+
+<mn>review</mn><br><br>
+
+
+
+  <label>language </label>
+
+  <select id="classSelect" style="background-color: #5c5b5b;color: whitesmoke;">
+
+    <option value="class1">Somali</option>
+
+    <option value="class1">English</option>
+
+    <option value="class1">Others</option>
+
+</select><br><br>
+
+
+ <p1 onclick="na()" >contacts: </p1><br><br>
+
+
+
+<script>
+function na(){
+
+  alert("school-name = sunlight\n number = 09########")
+}
+
+</script>
+  
+
+data<br><br>
+
+more<br><br>
+<p8><a style="color: #949393;" href="index.html">sunlight</a><span> • privacy policy • our info • more of us </p8></span>
+
+
+</div>
+<footer class="footer">
+<div class="social">
+<i class="fab fa-facebook"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-tiktok"></i>
+<i class="fab fa-youtupe"></i>
+
+</div>
+
+</footer>
+<script>
+function yy(){
+document.getElementById("ddr");
+window.location.href="index.html";
+
+
+}
+
+
+</script>
+<script src="app.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>

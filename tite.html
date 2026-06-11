@@ -1,0 +1,60 @@
+<button>Select Student</button>
+
+<select id="studentSelect"></select>
+
+<h4>📊 Enter Marks</h3>
+
+<input id="subject" placeholder="Subject">
+
+<input id="marks" placeholder="Marks">
+
+<input id="marksPassword" type="password" placeholder="Enter Marks Password">
+
+<button onclick="addMarks()">Save Marks</button>
+<script>
+window.addMarks = async function () {
+
+  const studentId = studentSelect.value;
+
+  const password = marksPassword.value;
+
+  if (password !== MARKS_PASSWORD) {
+
+    alert("❌ Wrong password! You cannot enter marks.");
+
+    return;
+
+  }
+
+  if (!subject.value || !marks.value) {
+
+    alert("Fill all fields");
+
+    return;
+
+  }
+
+  await addDoc(collection(db, "results"), {
+
+    studentId,
+
+    subject: subject.value,
+
+    marks: marks.value,
+
+    type: "marks",
+
+    date: new Date().toISOString()
+
+  });
+
+  alert("✅ Marks saved successfully");
+
+  subject.value = "";
+
+  marks.value = "";
+
+  marksPassword.value = "";
+
+};
+</script>
